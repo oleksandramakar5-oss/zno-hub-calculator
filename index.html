@@ -456,8 +456,8 @@
 
         const installmentsContainer = document.getElementById('installments-container');
         if (selectedSubjects.length >= 3) {
-            const monthlyPayment = Math.round(globalGrandTotal / 5);
-            installmentsContainer.innerHTML = `При оплаті частинами на 5 платежів: <strong>${monthlyPayment.toLocaleString('uk-UA')} ₴ / міс</strong>`;
+            const monthlyPayment = Math.round(globalGrandTotal / 3);
+            installmentsContainer.innerHTML = `При оплаті частинами на 3 платежі: <strong>${monthlyPayment.toLocaleString('uk-UA')} ₴ / платіж</strong>`;
             installmentsContainer.style.color = '#3730a3';
             installmentsContainer.style.fontWeight = '500';
         } else {
